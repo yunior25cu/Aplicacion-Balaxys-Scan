@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Balaxys Scan</string>
+    <string name="app_description">Gestión inteligente de documentos</string>
+    <string name="version_label">v%1$s [%2$s]</string>
+
+    <!-- Login -->
+    <string name="login_title">Balaxys Scan</string>
+    <string name="login_subtitle">Gestión inteligente de documentos</string>
+    <string name="email_label">Correo electrónico</string>
+    <string name="email_placeholder">usuario@empresa.com</string>
+    <string name="password_label">Contraseña</string>
+    <string name="login_button">Iniciar Sesión</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Balaxys Scan</string>
+    <string name="no_documents">No hay documentos</string>
+    <string name="scan_instruction">Escanea una factura para comenzar el proceso de OCR</string>
+    <string name="scan_button">Escanear Documento</string>
+    <string name="upload_button">Iniciar Procesamiento OCR</string>
+    <string name="discard_button">Descartar y volver a escanear</string>
+
+    <!-- Status -->
+    <string name="status_title">Estado del Proceso</string>
+    <string name="finish_button">Finalizar y Volver</string>
+
+    <!-- Support -->
+    <string name="support_contact">Soporte: soporte@balaxys.com</string>
+    <string name="install_instruction">Para instalar, habilite "Fuentes desconocidas" en los ajustes de seguridad de su dispositivo Android.</string>
+</resources>
